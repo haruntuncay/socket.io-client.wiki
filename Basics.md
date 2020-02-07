@@ -75,8 +75,10 @@ IO.of("http://localhost:3000/")
 ```
 
 - **`IO#callFactory(okhttp3.Call.Factory callFactory)`**, this option allows you to provide your own `okhttp3.Call.Factory`, which is used by the polling transport when making `GET` and `POST` requests for reading and writing, respectively.
+
 **Note**: This also allows you to register SSL/TLS capable `okhttp3.Call.Factory` so that you can talk over **https**. For an example, see [Secure Connections](/secure_connections).
 
 - **`IO#webSocketFactory(okhttp3.WebSocket.Factory webSocketFactory)`**, this option allows you to provide your own `okhttp3.WebSocket.Factory`, which is used by the websocket transport to initiate a websocket connection.
+
 **Note**: This also allows you to register SSL/TLS capable `okhttp3.WebSocket.Factory` so that you can talk over **wss**. For an example, see [Secure Connections](/secure_connections).
 
