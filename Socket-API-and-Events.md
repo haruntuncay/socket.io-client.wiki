@@ -23,7 +23,7 @@ socket.emit("eventName", new Object[]{"data"}, args -> {
 
 - **`String Socket#getSocketId()`**, returns the socket id that is used by socket.io to identify this session.
 - 
-- **`socketio_client.Manager Socket#getManager()`**, returns the manager instance that manages this client socket. See [manager](/Managers) for details.
+- **`socketio_client.Manager Socket#getManager()`**, returns the manager instance that manages this client socket. See [manager](Managers) for details.
 
 
  ## Events
