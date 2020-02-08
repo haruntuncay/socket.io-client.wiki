@@ -1,0 +1,1 @@
+# Inner Details for the curios and for the contributors
