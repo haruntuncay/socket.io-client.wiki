@@ -10,14 +10,14 @@ socket.open();
 ```
 
 ## Options
-Since this library exposes `socketio_client.IO` as a builder for sockets, it also takes on the responsibility of configuring them. Available options, there explanations and default values are detailed below.
+Since this library exposes `socketio_client.IO` as a builder for sockets, it also takes on the responsibility of configuring them. Available options, their explanations and default values are explained below.
 
 - **`String[] transports`**, this option indicates which transports (polling or websocket) the client wants to use.
 Available choices are `PollingTransport.NAME` and `WebSocketTransport.NAME`, which respectively causes polling and websocket transports to be used.
 
-**Note**: By default, `transports` array includes both of these values, which causes the transport to start with polling connection, and then upgrade to websocket connection, if possible. ..
+**Note**: By default, `transports` array includes both of these values, which causes the transport to start with polling connection, and then upgrade to websocket connection, if possible.
   
-  If you want to use only one of them explicitly, you can use `pollingOnly()` or `webSocketOnly()` options do specify. For example:
+  If you want to use only one of them exclusively, you can use `pollingOnly()` or `webSocketOnly()` options to specify. For example:
 ```
 // By default, it will start with a polling transport,
 // and then will try to upgrade to websocket transport, if possible.
@@ -35,7 +35,7 @@ Socket socket = IO.of("http://localhost:3000/")
                   .socket();
  ```
  
-- **`IO#query(String key, String value)`**, this method allows users to register query parameters that will be included on the connection url.
+- **`IO#query(String key, String value)`**, this method allows users to register query parameters that will be included in requests.
 For example:
 ```
 IO.of(url)
@@ -44,7 +44,7 @@ IO.of(url)
   .socket()
 ```
 
-- **`IO#header(String key, String value)`**, this method allows users to register headers that will be included in all requests.
+- **`IO#header(String key, String value)`**, this method allows users to register headers that will be included in requests.
 ```
 IO.of(url)
   .query("header1", "value1")
@@ -76,9 +76,9 @@ IO.of("http://localhost:3000/")
 
 - **`IO#callFactory(okhttp3.Call.Factory callFactory)`**, this option allows you to provide your own `okhttp3.Call.Factory`, which is used by the polling transport when making `GET` and `POST` requests for reading and writing, respectively.
 
-**Note**: This also allows you to register SSL/TLS capable `okhttp3.Call.Factory` so that you can talk over **https**. For an example, see [Secure Connections](/secure_connections).
+**Note**: This also allows you to register SSL/TLS capable `okhttp3.Call.Factory` so that you can talk over **https**. For an example, see [Secure Connections](Secure-Connections).
 
 - **`IO#webSocketFactory(okhttp3.WebSocket.Factory webSocketFactory)`**, this option allows you to provide your own `okhttp3.WebSocket.Factory`, which is used by the websocket transport to initiate a websocket connection.
 
-**Note**: This also allows you to register SSL/TLS capable `okhttp3.WebSocket.Factory` so that you can talk over **wss**. For an example, see [Secure Connections](/secure_connections).
+**Note**: This also allows you to register SSL/TLS capable `okhttp3.WebSocket.Factory` so that you can talk over **wss**. For an example, see [Secure Connections](Secure-Connections).
 
