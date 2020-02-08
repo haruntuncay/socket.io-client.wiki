@@ -1,7 +1,7 @@
 
 ## Secure Connections
 
-You can have your connections use the secure versions of the `http` and `ws` protocols by providing SSL/TLS capable `okhttp3.Call.Factory` and `okhttp3.WebSocket.Factory` instances. You can use the `IO#callFactory(Call.Factory callFactory)` and `IO#webSocketFactory(WebSocket.Factory webSocketFactory)` to provide your call and websocket factories, respectively. Here is an example of how you can create  a `okhttp3.OkHttpClient` that uses custom public certificates and how to secure your socket.io client:
+You can have your connections use the secure versions of the `http` and `ws` protocols by providing SSL/TLS capable `okhttp3.Call.Factory` and `okhttp3.WebSocket.Factory` instances. You can use the `IO#callFactory(Call.Factory callFactory)` and `IO#webSocketFactory(WebSocket.Factory webSocketFactory)` to provide your call and websocket factories, respectively. Here is an example of how you can create  an `okhttp3.OkHttpClient` that uses custom public certificates and how to secure your socket.io client:
 ```
 CertificateFactory certificateFactory = CertificateFactory.getInstance("X.509");  
 Certificate cert = certificateFactory.generateCertificate(new FileInputStream("path\\to\\certificate.pem"));  
